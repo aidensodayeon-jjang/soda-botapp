@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+
+# React Native / Metro
+.metro-health-check*
+*.log
+.watchmanconfig
+
+# native build
+ios/Pods/
+ios/build/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+android/.cxx/
+*.keystore
+!debug.keystore
+
+# ruby / cocoapods
+vendor/bundle/
+.bundle/
+
+# misc
+.DS_Store
+.env
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code local files
+.claude/
